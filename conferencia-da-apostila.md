@@ -1,6 +1,10 @@
 # Conferência da apostila
 
-Ao refazer os exemplos em código, alguns resultados impressos na apostila não coincidiram com as contas. A página é a impressa no rodapé.
+**Edição conferida:** arquivos "Aulas 1 a 9" (116 páginas) e "Aulas 10 a 20" (148 páginas), gerados em fevereiro e março de 2006.
+
+Esta lista vale só para essa edição. Há edições mais recentes, que podem já trazer as correções: confira o seu exemplar antes de usar a tabela. A versão de 2010 está no [Canal CECIERJ](https://canal.cecierj.edu.br/recurso/6447).
+
+Ao refazer os exemplos em código, estes resultados impressos não coincidiram com as contas. A página é a impressa no rodapé.
 
 | Aula | Página | Onde | Impresso | Conferido |
 |---|---|---|---|---|

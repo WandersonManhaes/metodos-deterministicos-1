@@ -49,4 +49,8 @@ O R básico não faz cálculo algébrico. Por isso, nas aulas de limites, o cód
 
 ## Material de referência
 
-A sequência das aulas e parte dos dados dos exemplos seguem a apostila *Métodos Determinísticos 1*, da Fundação CECIERJ/CEDERJ. A apostila não está incluída neste repositório.
+A sequência das aulas e parte dos dados dos exemplos seguem a apostila *Métodos Determinísticos I*, da Fundação CECIERJ/CEDERJ, em uma edição antiga: os dois arquivos usados, "Aulas 1 a 9" e "Aulas 10 a 20", foram gerados em 2006.
+
+A apostila não está incluída aqui. Há uma edição mais recente (volume único, 2010) no [Canal CECIERJ](https://canal.cecierj.edu.br/recurso/6447). A divisão das aulas pode ser diferente entre as edições.
+
+Os pontos da edição de 2006 em que as contas não coincidiram estão em [conferencia-da-apostila.md](conferencia-da-apostila.md).
